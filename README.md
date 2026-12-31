@@ -11,10 +11,11 @@ A simple Django web application for managing tasks and tags.
 
 ## Installation & Setup
 
-1. Clone the repository:
+1. Clone the repository and switch to the `dev` branch:
    ```bash
-   git clone [https://github.com/sidornazik/todo-list.git](https://github.com/sidornazik/todo-list.git)
+   git clone https://github.com/sidornazik/todo-list.git
    cd todo-list
+   git checkout dev
    ```
 
 2. Create and activate a virtual environment:
